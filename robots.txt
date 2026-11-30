@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manipulator36.ru/sitemap.xml
